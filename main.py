@@ -1,17 +1,18 @@
 """Write the late excuse to entry.txt.
 
 The excuse is one line in an employee voice, said to the
-boss on arrival. The ticket gate swallowed the travel
-card, then its screen asked for that same card to be
-tapped again, so the commute stopped at a machine
-demanding the one thing it had just taken.
+boss on arrival. The neighbor's cat slept on the warm
+bonnet, and its owner stood guard over the car, so the
+commute waited on a sleeping cat that nobody was allowed
+to wake.
 """
 
 import os
 
 ENTRY = (
-    "The ticket gate swallowed my card, "
-    "then displayed: please tap again."
+    "Sorry I'm late — the neighbor's cat slept on my "
+    "bonnet, and its owner stood guard: waking it "
+    "would be cruelty."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 159
